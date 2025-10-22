@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager - Interactive Web Application</title>
+    <meta name="description" content="Real-time task management application with dynamic content updates">
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-icon">✓</div>
+            <h1>Task Manager</h1>
+            <p>Stay organized and productive with real-time task management</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="totalTasks">0</div>
+                <div class="stat-label">Total Tasks</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="activeTasks">0</div>
+                <div class="stat-label">Active</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="completedTasks">0</div>
+                <div class="stat-label">Completed</div>
+            </div>
+        </div>
+
+        <!-- Input Form -->
+        <div class="input-section">
+            <form class="input-form" id="taskForm">
+                <input type="text" id="taskInput" placeholder="What needs to be done?" required>
+                <button type="submit" class="btn btn-primary">➕ Add Task</button>
+            </form>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Tasks Container -->
+        <div class="tasks-container" id="tasksContainer">
+            <div class="empty-state">No tasks yet. Add one to get started!</div>
+        </div>
+
+        <!-- Clear Completed -->
+        <div class="clear-section" id="clearSection" style="display: none;">
+            <button class="btn-clear" id="clearCompletedBtn">Clear Completed</button>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Task 6: Interactive Web Application - SaiKet Systems</p>
+            <p>Built with HTML, CSS & JavaScript</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
